@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khảo sát Nhân viên Cuối năm 2026 | Yena Language Center</title>
+  <meta name="description" content="Khảo sát nhân viên cuối năm 2026 - Nhìn lại công việc năm 2026 và định hướng năm 2027 tại Yena Language Center." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <style>html, body { margin: 0; padding: 0; scroll-behavior: smooth; }</style>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div id="yena-survey-app">
+<!-- Sticky Top Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand-wrap" aria-label="Yena Language Center">
+        <img class="brand-logo" src="./yena-logo.png" alt="Yena Language Center" />
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-tag">Khảo sát nhân viên<br />cuối năm 2026</span>
+      </a>
+
+      <nav class="stepper-nav" aria-label="Các phần khảo sát">
+        <button type="button" class="step-pill active" data-step="1">
+          <span class="step-dot dot-1"></span><span>1. Nhìn lại<span class="hide-xs"> 2026</span></span>
+        </button>
+        <button type="button" class="step-pill" data-step="2">
+          <span class="step-dot dot-2"></span><span>2. Trải nghiệm</span>
+        </button>
+        <button type="button" class="step-pill" data-step="3">
+          <span class="step-dot dot-3"></span><span>3. Định hướng<span class="hide-xs"> 2027</span></span>
+        </button>
+      </nav>
+
+      <div class="topbar-status">
+        <span class="progress-chip" id="answeredCountChip">0/15 câu</span>
+      </div>
+    </div>
+    <div class="top-progress-track">
+      <div class="top-progress-fill" id="topProgressFill"></div>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <!-- Hero & Introduction -->
+    <section class="hero-card" id="heroSection">
+      <div class="hero-accent-bar" aria-hidden="true"></div>
+
+      <div class="hero-meta-row">
+        <div class="hero-eyebrow">
+          <span>Yena Language Center</span>
+          <span class="hero-dots" aria-hidden="true">
+            <span style="background: var(--dot-cyan);"></span>
+            <span style="background: var(--dot-gold);"></span>
+            <span style="background: var(--dot-coral);"></span>
+          </span>
+          <span>Khảo sát nhân viên cuối năm</span>
+        </div>
+        <div class="hero-time-badge">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>Thời gian dự kiến 12–15 phút</span>
+        </div>
+      </div>
+
+      <h1 class="hero-title">Nhìn lại công việc năm 2026</h1>
+      <p class="hero-lead">
+        Yena muốn biết điều gì đã giúp bạn làm việc tốt, điều gì còn gây khó khăn và bạn mong nhận được hỗ trợ gì trong năm 2027. Nếu mới gia nhập, bạn chỉ cần chia sẻ về thời gian đã làm việc tại Yena.
+      </p>
+
+      <!-- Confidentiality & Voluntary Participation Notice -->
+      <div class="privacy-box" role="note" aria-label="Cam kết bảo mật nội bộ và tự nguyện">
+        <div class="privacy-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        </div>
+        <div class="privacy-text">
+          <strong>Thông tin người điền và câu trả lời của bạn được bảo mật nội bộ tại Yena.</strong> Họ tên và số điện thoại chỉ dùng để ghi nhận phản hồi và hỗ trợ phù hợp trong năm 2027. Với 15 câu hỏi khảo sát bên dưới, bạn vẫn có thể bỏ qua bất kỳ câu nào; hãy tránh nêu tên người khác, mã lớp hoặc chi tiết dễ nhận ra học viên.
+        </div>
+      </div>
+
+      <!-- Scientific Design Basis Overview (Position 1: Top Overview) -->
+      <div class="science-overview" aria-label="Nền tảng khoa học và tâm lý học ứng dụng">
+        <div class="science-overview-head">
+          <div class="science-kicker">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 9V3"/><path d="M14 9V3"/><path d="M6.864 18.364 10 9h4l3.136 9.364A2 2 0 0 1 15.239 21H8.761a2 2 0 0 1-1.897-2.636Z"/><path d="M8.5 14h7"/></svg>
+            <span>Cơ sở thiết kế: Nền tảng khoa học &amp; tâm lý học ứng dụng</span>
+          </div>
+        </div>
+        <p class="science-sub">
+          Bài khảo sát được xây dựng dựa trên 4 khung chuẩn quốc tế về quản trị tổ chức và tâm lý học ứng dụng, giúp lắng nghe khách quan và biến chia sẻ của bạn thành cải thiện cụ thể cho năm 2027. Nhấn vào từng thẻ để xem vị trí áp dụng:
+        </p>
+        <div class="pillar-grid">
+          <button type="button" class="pillar-chip" data-jump-step="2" data-jump-target="q6-card">
+            <span class="pillar-code">HSE <span class="pillar-qref">Câu 06</span></span>
+            <span class="pillar-desc">Các nhóm điều kiện làm việc</span>
+          </button>
+          <button type="button" class="pillar-chip" data-jump-step="2" data-jump-target="q6-card">
+            <span class="pillar-code">Edmondson <span class="pillar-qref">Câu 06</span></span>
+            <span class="pillar-desc">An toàn tâm lý tại nơi làm việc</span>
+          </button>
+          <button type="button" class="pillar-chip" data-jump-step="2" data-jump-target="sbi-callout">
+            <span class="pillar-code">CCL – SBI <span class="pillar-qref">Câu 07–08</span></span>
+            <span class="pillar-desc">Phản hồi Tình huống – Hành vi – Tác động</span>
+          </button>
+          <button type="button" class="pillar-chip" data-jump-step="3" data-jump-target="smart-callout">
+            <span class="pillar-code">OPM – SMART <span class="pillar-qref">Câu 13–14</span></span>
+            <span class="pillar-desc">Thiết lập mục tiêu cụ thể &amp; khả thi</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Utility Bar: Draft Auto-save & View Mode -->
+    <div class="utility-bar" id="utilityBar">
+      <div class="draft-pill">
+        <span class="draft-dot" aria-hidden="true"></span>
+        <span id="draftStatusText">Tiến độ tự động lưu tạm trên trình duyệt</span>
+      </div>
+      <div class="utility-actions">
+        <button type="button" class="btn-ghost-sm" id="toggleViewBtn">Xem toàn bộ 3 phần</button>
+        <button type="button" class="btn-ghost-sm" id="resetDraftBtn">Xóa nháp</button>
+      </div>
+    </div>
+
+    <!-- Survey Form -->
+    <form id="yenaSurveyForm" novalidate>
+
+      <!-- Respondent Information Card -->
+      <div class="respondent-card" id="respondent-card">
+        <div class="respondent-head">
+          <div class="respondent-title-group">
+            <div class="respondent-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div>
+              <h2 class="respondent-title">Thông tin người điền</h2>
+              <p class="respondent-sub">Được bảo mật nội bộ và chỉ dùng cho mục đích tổng hợp, hỗ trợ nhân sự năm 2027.</p>
+            </div>
+          </div>
+          <span class="required-pill">Bắt buộc điền</span>
+        </div>
+
+        <div class="respondent-grid">
+          <div class="field-group">
+            <label class="field-label" for="respondentName">
+              <span>Họ và tên</span>
+              <span class="req-star" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="text"
+              id="respondentName"
+              name="fullName"
+              class="survey-input"
+              placeholder="Nhập họ và tên của bạn"
+              autocomplete="name"
+              required
+            />
+            <span class="field-error" id="nameError">Vui lòng nhập họ và tên của bạn.</span>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="respondentPhone">
+              <span>Số điện thoại</span>
+              <span class="req-star" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="tel"
+              id="respondentPhone"
+              name="phone"
+              class="survey-input"
+              placeholder="Ví dụ: 0912 345 678"
+              inputmode="tel"
+              autocomplete="tel"
+              required
+            />
+            <span class="field-error" id="phoneError">Vui lòng nhập số điện thoại hợp lệ (9–11 chữ số).</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ================= PART 1: NHÌN LẠI CÔNG VIỆC NĂM 2026 ================= -->
+      <section class="survey-section active" id="section-1" data-section="1">
+        <div class="section-header-card">
+          <div>
+            <div class="section-kicker">
+              <span class="step-dot dot-1"></span>
+              <span>Phần 1 trên 3</span>
+            </div>
+            <h2 class="section-title">Nhìn lại công việc năm 2026</h2>
+          </div>
+          <div class="section-page-indicator" aria-label="Phần 1 trên 3">
+            <span class="page-dash active"></span>
+            <span class="page-dash"></span>
+            <span class="page-dash"></span>
+          </div>
+        </div>
+
+        <!-- Q01 -->
+        <div class="q-card" id="q1-card">
+          <div class="q-head">
+            <span class="q-num">01</span>
+            <div class="q-title-wrap">
+              <label class="q-label">Bạn đã hoàn thành các mục tiêu công việc năm 2026 ở mức nào?</label>
+              <div class="q-meta-right">
+                <button type="button" class="clear-btn" id="clearQ1Btn">✕ Bỏ chọn câu này</button>
+              </div>
+            </div>
+          </div>
+          <div class="choice-grid" role="radiogroup" aria-label="Câu 01">
+            <label class="choice-item" data-type="radio">
+              <input type="radio" name="q1" value="Chưa đạt mục tiêu nào" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Chưa đạt mục tiêu nào</span>
+            </label>
+            <label class="choice-item" data-type="radio">
+              <input type="radio" name="q1" value="Đạt một phần" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Đạt một phần</span>
+            </label>
+            <label class="choice-item" data-type="radio">
+              <input type="radio" name="q1" value="Đạt phần lớn" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Đạt phần lớn</span>
+            </label>
+            <label class="choice-item" data-type="radio">
+              <input type="radio" name="q1" value="Đạt tất cả" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Đạt tất cả</span>
+            </label>
+            <label class="choice-item" data-type="radio">
+              <input type="radio" name="q1" value="Chưa có mục tiêu rõ ràng" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Chưa có mục tiêu rõ ràng</span>
+            </label>
+            <label class="choice-item" data-type="radio">
+              <input type="radio" name="q1" value="Chưa đủ thông tin để đánh giá" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Chưa đủ thông tin để đánh giá</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Q02 -->
+        <div class="q-card">
+          <div class="q-head">
+            <span class="q-num">02</span>
+            <div class="q-title-wrap">
+              <label class="q-label" for="q2">Kết quả nào trong năm qua khiến bạn tự hào nhất?</label>
+              <p class="q-sub">Bạn đã làm gì và điều đó đã giúp học viên, đồng nghiệp hoặc Yena như thế nào?</p>
+            </div>
+          </div>
+          <div class="textarea-wrap">
+            <textarea id="q2" name="q2" class="survey-textarea" placeholder="Chia sẻ kết quả hoặc khoảnh khắc khiến bạn tự hào nhất..."></textarea>
+          </div>
+        </div>
+
+        <!-- Q03 -->
+        <div class="q-card">
+          <div class="q-head">
+            <span class="q-num">03</span>
+            <div class="q-title-wrap">
+              <label class="q-label" for="q3">Bạn nhận thấy mình tiến bộ nhất ở kỹ năng nào?</label>
+              <p class="q-sub">Hãy kể một việc mà bây giờ bạn xử lý tốt hơn so với đầu năm hoặc khi mới vào làm.</p>
+            </div>
+          </div>
+          <div class="textarea-wrap">
+            <textarea id="q3" name="q3" class="survey-textarea" placeholder="Ví dụ: kỹ năng đứng lớp, tư vấn học viên, phối hợp nhóm, quản lý thời gian..."></textarea>
+          </div>
+        </div>
+
+        <!-- Q04 -->
+        <div class="q-card">
+          <div class="q-head">
+            <span class="q-num">04</span>
+            <div class="q-title-wrap">
+              <label class="q-label" for="q4">Có việc gì bạn chưa làm được như mong muốn?</label>
+              <p class="q-sub">Điều gì đã cản trở bạn? Có thể là cách làm của bạn hoặc điều kiện làm việc tại trung tâm.</p>
+            </div>
+          </div>
+          <div class="textarea-wrap">
+            <textarea id="q4" name="q4" class="survey-textarea" placeholder="Chia sẻ thẳng thắn những điều còn dang dở và yếu tố gây cản trở..."></textarea>
+          </div>
+        </div>
+
+        <!-- Q05 -->
+        <div class="q-card">
+          <div class="q-head">
+            <span class="q-num">05</span>
+            <div class="q-title-wrap">
+              <label class="q-label" for="q5">Nếu gặp lại tình huống đó, bạn muốn thử cách làm nào khác?</label>
+              <p class="q-sub">Bạn có thể nêu một việc mình sẽ chủ động làm và một việc cần đồng nghiệp phối hợp.</p>
+            </div>
+          </div>
+          <div class="textarea-wrap">
+            <textarea id="q5" name="q5" class="survey-textarea" placeholder="Nêu điều bạn sẽ chủ động điều chỉnh và sự phối hợp mong muốn..."></textarea>
+          </div>
+        </div>
+
+        <div class="section-nav-buttons">
+          <span></span>
+          <button type="button" class="btn-primary" data-go-step="2">
+            <span>Tiếp tục Phần 2: Trải nghiệm tại Yena</span>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ================= PART 2: TRẢI NGHIỆM LÀM VIỆC TẠI YENA ================= -->
+      <section class="survey-section" id="section-2" data-section="2">
+        <div class="section-header-card">
+          <div>
+            <div class="section-kicker">
+              <span class="step-dot dot-2"></span>
+              <span>Phần 2 trên 3</span>
+            </div>
+            <h2 class="section-title">Trải nghiệm làm việc tại Yena</h2>
+          </div>
+          <div class="section-page-indicator" aria-label="Phần 2 trên 3">
+            <span class="page-dash"></span>
+            <span class="page-dash active"></span>
+            <span class="page-dash"></span>
+          </div>
+        </div>
+
+        <!-- Q06 -->
+        <div class="q-card" id="q6-card">
+          <div class="q-head">
+            <span class="q-num">06</span>
+            <div class="q-title-wrap">
+              <label class="q-label">Trong năm 2026, trải nghiệm của bạn tại Yena như thế nào?</label>
+              <p class="q-sub">Chọn mức độ đồng ý cho từng dòng. Bạn có thể bỏ qua nếu không muốn trả lời (nhấn lại ô đang chọn để bỏ chọn).</p>
+              <div class="q-meta-right">
+                <span class="limit-badge" id="q6CountBadge">Đã đánh giá 0/14 nhận định</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Position 2: Scientific Basis for Question 06 (HSE + Amy Edmondson) -->
+          <div class="science-callout inside-card" role="note" aria-label="Cơ sở thiết kế Câu 6">
+            <div class="science-callout-top">
+              <div class="science-badge-group">
+                <span class="science-tag">Cơ sở thiết kế • Câu 06</span>
+                <span class="science-tag teal">HSE – Điều kiện làm việc</span>
+                <span class="science-tag teal">Amy Edmondson – An toàn tâm lý</span>
+              </div>
+            </div>
+            <p>
+              Câu 6 tham khảo các nhóm điều kiện làm việc của <strong>HSE</strong> (vai trò, khối lượng công việc, quyền chủ động, hỗ trợ, mối quan hệ, thay đổi) và nghiên cứu của <strong>Amy Edmondson</strong> về <strong>an toàn tâm lý</strong> — giúp phản ánh khách quan cả điều kiện vận hành lẫn mức độ an tâm khi bạn nêu ý kiến hoặc bất đồng quan điểm.
+            </p>
+          </div>
+
+          <!-- Scale Legend -->
+          <div class="likert-legend" aria-label="Thang đo mức độ đồng ý">
+            <div class="legend-item"><span class="legend-key">1</span><span>Hoàn toàn không đồng ý</span></div>
+            <div class="legend-item"><span class="legend-key">2</span><span>Không đồng ý</span></div>
+            <div class="legend-item"><span class="legend-key">3</span><span>Trung lập</span></div>
+            <div class="legend-item"><span class="legend-key">4</span><span>Đồng ý</span></div>
+            <div class="legend-item"><span class="legend-key">5</span><span>Hoàn toàn đồng ý</span></div>
+            <div class="legend-item"><span class="legend-key">K</span><span>Chưa đủ thông tin / không áp dụng</span></div>
+          </div>
+
+          <!-- Desktop Likert Table -->
+          <div class="likert-table-wrap">
+            <table class="likert-table" aria-label="Bảng đánh giá trải nghiệm làm việc">
+              <thead>
+                <tr>
+                  <th>Nhận định</th>
+                  <th title="Hoàn toàn không đồng ý">1</th>
+                  <th title="Không đồng ý">2</th>
+                  <th title="Trung lập">3</th>
+                  <th title="Đồng ý">4</th>
+                  <th title="Hoàn toàn đồng ý">5</th>
+                  <th title="Chưa đủ thông tin hoặc không áp dụng">K</th>
+                </tr>
+              </thead>
+              <tbody id="likertTableBody"></tbody>
+            </table>
+          </div>
+
+          <!-- Mobile Likert Cards -->
+          <div class="likert-mobile-list" id="likertMobileList"></div>
+        </div>
+
+        <!-- Position 3: Scientific Basis for Questions 07–08 (CCL – Phản hồi SBI) -->
+        <div class="science-callout" id="sbi-callout" role="note" aria-label="Cơ sở thiết kế Câu 7 và 8">
+          <div class="science-callout-top">
+            <div class="science-badge-group">
+              <span class="science-tag">Cơ sở thiết kế • Câu 07–08</span>
+              <span class="science-tag teal">CCL – Phản hồi SBI</span>
+            </div>
+          </div>
+          <p>
+            Câu 7–8 dùng cách phản hồi <strong>SBI</strong> (Center for Creative Leadership), gợi người viết nêu rõ tình huống, hành vi quan sát được và tác động thực tế — giúp góp ý mang tính xây dựng, cụ thể và không quy chụp cá nhân.
+          </p>
+          <div class="framework-pills">
+            <div class="fw-pill"><span class="fw-letter">S</span><span><strong>Tình huống:</strong> Khi nào / ở bối cảnh nào?</span></div>
+            <div class="fw-pill"><span class="fw-letter">B</span><span><strong>Hành vi quan sát được:</strong> Việc cụ thể đã diễn ra</span></div>
+            <div class="fw-pill"><span class="fw-letter">I</span><span><strong>Tác động:</strong> Ảnh hưởng đến bạn &amp; công việc</span></div>
+          </div>
+        </div>
+
+        <!-- Q07 -->
+        <div class="q-card">
+          <div class="q-head">
+            <span class="q-num">07</span>
+            <div class="q-title-wrap">
+              <label class="q-label" for="q7">Điều gì ở Yena khiến bạn hài lòng nhất và muốn giữ lại?</label>
+              <p class="q-sub">Hãy nêu một việc cụ thể và cho biết vì sao việc đó có ích với bạn.</p>
+            </div>
+          </div>
+          <div class="textarea-wrap">
+            <textarea id="q7" name="q7" class="survey-textarea" placeholder="Gợi ý SBI: Tình huống đó là gì? Điều gì cụ thể đã diễn ra và giúp ích cho bạn ra sao?"></textarea>
+          </div>
+        </div>
+
+        <!-- Q08 -->
+        <div class="q-card">
+          <div class="q-head">
+            <span class="q-num">08</span>
+            <div class="q-title-wrap">
+              <label class="q-label" for="q8">Điều gì ở Yena khiến bạn chưa hài lòng, nếu có?</label>
+              <p class="q-sub">Khi nào việc đó xảy ra? Bạn quan sát thấy gì và công việc bị ảnh hưởng ra sao?</p>
+            </div>
+          </div>
+          <div class="textarea-wrap">
+            <textarea id="q8" name="q8" class="survey-textarea" placeholder="Gợi ý SBI: Khi nào xảy ra (S) – Bạn quan sát thấy điều gì (B) – Công việc bị ảnh hưởng ra sao (I)? (Tránh nêu tên cá nhân hoặc mã lớp)"></textarea>
+          </div>
+        </div>
+
+        <!-- Q09 -->
+        <div class="q-card">
+          <div class="q-head">
+            <span class="q-num">09</span>
+            <div class="q-title-wrap">
+              <label class="q-label" for="q9">Nếu chỉ thay đổi một việc trong quý I/2027, Yena nên làm gì trước?</label>
+              <p class="q-sub">Bạn mong thấy điều gì khác đi khi thay đổi này có hiệu quả?</p>
+            </div>
+          </div>
+          <div class="textarea-wrap">
+            <textarea id="q9" name="q9" class="survey-textarea" placeholder="Nêu một ưu tiên thay đổi thiết thực nhất trong quý I/2027 và kết quả bạn kỳ vọng..."></textarea>
+          </div>
+        </div>
+
+        <div class="section-nav-buttons">
+          <button type="button" class="btn-secondary" data-go-step="1">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+            <span>Quay lại Phần 1</span>
+          </button>
+          <button type="button" class="btn-primary" data-go-step="3">
+            <span>Tiếp tục Phần 3: Định hướng 2027</span>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ================= PART 3: ĐỊNH HƯỚNG VÀ MONG MUỐN NĂM 2027 ================= -->
+      <section class="survey-section" id="section-3" data-section="3">
+        <div class="section-header-card">
+          <div>
+            <div class="section-kicker">
+              <span class="step-dot dot-3"></span>
+              <span>Phần 3 trên 3</span>
+            </div>
+            <h2 class="section-title">Định hướng và mong muốn năm 2027</h2>
+            <p class="section-note">Ở câu 10 và 11, mỗi câu chọn tối đa hai phương án. Bạn có thể viết ý khác ở câu 12.</p>
+          </div>
+          <div class="section-page-indicator" aria-label="Phần 3 trên 3">
+            <span class="page-dash"></span>
+            <span class="page-dash"></span>
+            <span class="page-dash active"></span>
+          </div>
+        </div>
+
+        <!-- Q10 -->
+        <div class="q-card" id="q10-card">
+          <div class="q-head">
+            <span class="q-num">10</span>
+            <div class="q-title-wrap">
+              <label class="q-label">Năm 2027, bạn muốn phát triển theo hướng nào?</label>
+              <div class="q-meta-right">
+                <span class="limit-badge" id="q10LimitBadge">Chọn tối đa 2 phương án • Đã chọn 0/2</span>
+              </div>
+            </div>
+          </div>
+          <div class="choice-grid" data-max-select="2" data-group="q10">
+            <label class="choice-item" data-type="checkbox">
+              <input type="checkbox" name="q10" value="Đào sâu chuyên môn hiện tại" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Đào sâu chuyên môn hiện tại</span>
+            </label>
+            <label class="choice-item" data-type="checkbox">
+              <input type="checkbox" name="q10" value="Thử một vai trò khác tại Yena" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Thử một vai trò khác tại Yena</span>
+            </label>
+            <label class="choice-item" data-type="checkbox">
+              <input type="checkbox" name="q10" value="Hướng dẫn đồng nghiệp mới" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Hướng dẫn đồng nghiệp mới</span>
+            </label>
+            <label class="choice-item" data-type="checkbox">
+              <input type="checkbox" name="q10" value="Phụ trách nhóm hoặc dự án" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Phụ trách nhóm hoặc dự án</span>
+            </label>
+            <label class="choice-item" data-type="checkbox">
+              <input type="checkbox" name="q10" value="Duy trì công việc hiện tại" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Duy trì công việc hiện tại</span>
+            </label>
+            <label class="choice-item" data-type="checkbox">
+              <input type="checkbox" name="q10" value="Cần thêm thời gian để định hướng" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Cần thêm thời gian để định hướng</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Q11 -->
+        <div class="q-card" id="q11-card">
+          <div class="q-head">
+            <span class="q-num">11</span>
+            <div class="q-title-wrap">
+              <label class="q-label">Bạn mong Yena ưu tiên hỗ trợ điều gì?</label>
+              <div class="q-meta-right">
+                <span class="limit-badge" id="q11LimitBadge">Chọn tối đa 2 phương án • Đã chọn 0/2</span>
+              </div>
+            </div>
+          </div>
+          <div class="choice-grid" data-max-select="2" data-group="q11">
+            <label class="choice-item" data-type="checkbox">
+              <input type="checkbox" name="q11" value="Đào tạo nghiệp vụ, chuyên môn" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Đào tạo nghiệp vụ, chuyên môn</span>
+            </label>
+            <label class="choice-item" data-type="checkbox">
+              <input type="checkbox" name="q11" value="Hướng dẫn riêng từ quản lý" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Hướng dẫn riêng từ quản lý</span>
+            </label>
+            <label class="choice-item" data-type="checkbox">
+              <input type="checkbox" name="q11" value="Lịch làm việc, khối lượng công việc" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Lịch làm việc, khối lượng công việc</span>
+            </label>
+            <label class="choice-item" data-type="checkbox">
+              <input type="checkbox" name="q11" value="Lương, thù lao hoặc phúc lợi" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Lương, thù lao hoặc phúc lợi</span>
+            </label>
+            <label class="choice-item" data-type="checkbox">
+              <input type="checkbox" name="q11" value="Công cụ, học liệu, cơ sở vật chất" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Công cụ, học liệu, cơ sở vật chất</span>
+            </label>
+            <label class="choice-item" data-type="checkbox">
+              <input type="checkbox" name="q11" value="Lộ trình phát triển nghề nghiệp" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Lộ trình phát triển nghề nghiệp</span>
+            </label>
+            <label class="choice-item" data-type="checkbox">
+              <input type="checkbox" name="q11" value="Phối hợp giữa các bộ phận" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Phối hợp giữa các bộ phận</span>
+            </label>
+            <label class="choice-item" data-type="checkbox">
+              <input type="checkbox" name="q11" value="Ghi nhận đóng góp" />
+              <span class="choice-control" aria-hidden="true"></span>
+              <span class="choice-label">Ghi nhận đóng góp</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Q12 -->
+        <div class="q-card">
+          <div class="q-head">
+            <span class="q-num">12</span>
+            <div class="q-title-wrap">
+              <label class="q-label" for="q12">Bạn mong muốn cụ thể điều gì ở Yena trong năm 2027?</label>
+              <p class="q-sub">Bạn có thể giải thích lựa chọn trên hoặc nêu một mong muốn khác. Điều gì là quan trọng nhất với bạn?</p>
+            </div>
+          </div>
+          <div class="textarea-wrap">
+            <textarea id="q12" name="q12" class="survey-textarea" placeholder="Giải thích thêm về lựa chọn ở câu 10–11 hoặc chia sẻ mong muốn quan trọng nhất với bạn..."></textarea>
+          </div>
+        </div>
+
+        <!-- Position 4: Scientific Basis for Questions 13–14 (OPM – Mục tiêu SMART) -->
+        <div class="science-callout" id="smart-callout" role="note" aria-label="Cơ sở thiết kế Câu 13 và 14">
+          <div class="science-callout-top">
+            <div class="science-badge-group">
+              <span class="science-tag">Cơ sở thiết kế • Câu 13–14</span>
+              <span class="science-tag teal">OPM – Mục tiêu SMART</span>
+            </div>
+          </div>
+          <p>
+            Câu 13–14 vận dụng nguyên tắc <strong>SMART</strong> (theo hướng dẫn thiết lập mục tiêu hiệu suất của U.S. OPM) để giúp bạn xác định mục tiêu cụ thể, đo được, khả thi, phù hợp và có thời hạn, đồng thời chuyển hóa thành bước hành động ngay trong 30 ngày đầu năm.
+          </p>
+          <div class="framework-pills">
+            <div class="fw-pill"><span class="fw-letter teal">S</span><span>Cụ thể</span></div>
+            <div class="fw-pill"><span class="fw-letter teal">M</span><span>Đo được</span></div>
+            <div class="fw-pill"><span class="fw-letter teal">A</span><span>Khả thi</span></div>
+            <div class="fw-pill"><span class="fw-letter teal">R</span><span>Phù hợp</span></div>
+            <div class="fw-pill"><span class="fw-letter teal">T</span><span>Có thời hạn</span></div>
+          </div>
+        </div>
+
+        <!-- Q13 -->
+        <div class="q-card">
+          <div class="q-head">
+            <span class="q-num">13</span>
+            <div class="q-title-wrap">
+              <label class="q-label" for="q13">Đến thời điểm nào trong năm 2027, bạn muốn đạt kết quả gì?</label>
+              <p class="q-sub">Chọn một mục tiêu vừa sức, có ích cho công việc và nêu cách bạn sẽ nhận biết mình đã đạt được.</p>
+            </div>
+          </div>
+          <div class="textarea-wrap">
+            <textarea id="q13" name="q13" class="survey-textarea" placeholder="Gợi ý SMART: Đến thời điểm nào (T), bạn sẽ thực hiện điều gì cụ thể (S, A, R) và đo lường kết quả bằng dấu hiệu nào (M)?"></textarea>
+            <p class="example-hint">
+              <strong>Ví dụ:</strong> Đến 31/3, tôi sẽ thử dùng phiếu bàn giao trong 4 tuần, với mục tiêu không bỏ sót lần đổi lịch lớp nào.
+            </p>
+          </div>
+        </div>
+
+        <!-- Q14 -->
+        <div class="q-card">
+          <div class="q-head">
+            <span class="q-num">14</span>
+            <div class="q-title-wrap">
+              <label class="q-label" for="q14">Trong 30 ngày đầu năm 2027, bạn sẽ làm gì để tiến gần hơn đến mục tiêu?</label>
+              <p class="q-sub">Nếu cần hỗ trợ, hãy nêu việc bạn muốn quản lý hoặc đồng nghiệp cùng thực hiện.</p>
+            </div>
+          </div>
+          <div class="textarea-wrap">
+            <textarea id="q14" name="q14" class="survey-textarea" placeholder="Nêu 1–2 hành động đầu tiên bạn sẽ bắt đầu trong 30 ngày tới và sự hỗ trợ cần có (nếu cần)..."></textarea>
+          </div>
+        </div>
+
+        <!-- Q15 -->
+        <div class="q-card">
+          <div class="q-head">
+            <span class="q-num">15</span>
+            <div class="q-title-wrap">
+              <label class="q-label" for="q15">Còn điều gì bạn muốn Ban Giám đốc Yena lắng nghe?</label>
+            </div>
+          </div>
+          <div class="textarea-wrap">
+            <textarea id="q15" name="q15" class="survey-textarea" placeholder="Bất kỳ chia sẻ, đề xuất hoặc tâm tư nào khác bạn muốn gửi đến Ban Giám đốc..."></textarea>
+          </div>
+        </div>
+
+        <!-- Submit Area -->
+        <div class="submit-panel">
+          <p class="closing-thanks">Cảm ơn bạn đã dành thời gian chia sẻ cùng Yena.</p>
+          <p class="closing-note">Bạn có thể xem lại bất kỳ phần nào trước khi gửi. Thông tin và phản hồi của bạn được bảo mật nội bộ tại Yena Language Center.</p>
+          <div class="submit-actions">
+            <button type="button" class="btn-secondary section-nav-back-3" data-go-step="2">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+              <span>Quay lại Phần 2</span>
+            </button>
+            <button type="submit" class="btn-submit" id="submitBtn">
+              <span class="spinner" aria-hidden="true"></span>
+              <span id="submitBtnLabel">Gửi phiếu khảo sát</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </form>
+
+    <!-- Success Confirmation Screen -->
+    <section class="success-screen" id="successScreen" aria-live="polite">
+      <div class="success-icon" aria-hidden="true">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h2 class="success-title" id="successTitle">Cảm ơn bạn đã dành thời gian chia sẻ cùng Yena!</h2>
+      <p class="success-desc">
+        Phản hồi của bạn đã được ghi nhận an toàn. Mọi ý kiến đóng góp sẽ được tổng hợp khách quan để xây dựng môi trường làm việc tốt hơn và kế hoạch hỗ trợ thiết thực cho năm 2027.
+      </p>
+      <div class="success-code" id="responseIdBadge">Mã ghi nhận: —</div>
+      <div class="demo-alert" id="demoModeAlert">
+        <strong>Chế độ xem trước (Chưa gắn link Google Sheet):</strong> Giao diện đã hoạt động đầy đủ nhưng biến <code>GOOGLE_SCRIPT_URL</code> trong file HTML chưa được điền đường dẫn Web App Google Apps Script. Hãy làm theo <em>Hướng dẫn cài đặt</em> để kết nối Google Sheet thật trước khi gửi link cho nhân viên.
+      </div>
+      <div>
+        <button type="button" class="btn-secondary" id="submitAnotherBtn">Điền một phiếu mới</button>
+      </div>
+    </section>
+
+    <!-- Position 5: Full Scientific Basis & Transparency Block (Always visible for trust) -->
+    <section class="methodology-footer-card" aria-label="Cơ sở thiết kế và phạm vi sử dụng">
+      <div class="method-head">
+        <div class="method-icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        </div>
+        <h3>Cơ sở thiết kế &amp; Minh bạch khoa học</h3>
+      </div>
+      <p class="method-body">
+        Câu 6 tham khảo các nhóm điều kiện làm việc của HSE và nghiên cứu của Amy Edmondson về an toàn tâm lý. Câu 7–8 dùng cách phản hồi SBI, gợi người viết nêu tình huống, hành vi quan sát được và tác động. Câu 13–14 vận dụng SMART để xác định mục tiêu cụ thể, đo được, khả thi, phù hợp và có thời hạn.
+      </p>
+      <div class="method-disclaimer">
+        <strong>Lưu ý khoa học:</strong> Phiếu được soạn riêng cho Yena, chưa được kiểm định để dùng như một trắc nghiệm tâm lý. Dữ liệu chỉ được sử dụng cho mục đích lắng nghe và cải thiện môi trường làm việc nội bộ.
+      </div>
+      <div class="method-refs">
+        <span class="ref-pill">HSE – điều kiện làm việc</span>
+        <span class="ref-pill">Edmondson – an toàn tâm lý</span>
+        <span class="ref-pill">CCL – phản hồi SBI</span>
+        <span class="ref-pill">OPM – mục tiêu SMART</span>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="page-footer">
+      <div class="footer-brand">
+        <img class="footer-logo" src="./yena-logo.png" alt="Yena Language Center" />
+      </div>
+      <div>Khảo sát nhân viên cuối năm 2026 &nbsp;/&nbsp; Yena Language Center</div>
+    </footer>
+  </main>
+
+  <!-- Confirm Blank Submit Modal -->
+  <div class="modal-backdrop" id="blankModal" role="dialog" aria-modal="true" aria-labelledby="blankModalTitle">
+    <div class="modal-box">
+      <h4 id="blankModalTitle">Bạn chưa trả lời câu nào</h4>
+      <p>Phiếu cho phép bỏ qua bất kỳ câu nào, nhưng hiện tại toàn bộ 15 câu đang để trống. Bạn muốn quay lại điền thêm hay vẫn gửi phiếu trống?</p>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary" id="blankCancelBtn">Quay lại điền</button>
+        <button type="button" class="btn-primary" id="blankConfirmBtn">Vẫn gửi</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>

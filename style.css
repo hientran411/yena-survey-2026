@@ -1,0 +1,1721 @@
+/* Yena Language Center - Employee Survey 2026 Stylesheet (Scoped for GitHub Pages & LadiPage) */
+#yena-survey-app {
+      --navy: #1B2A4A;
+      --navy-deep: #14233C;
+      --navy-header: #183654;
+      --teal: #0F766E;
+      --teal-mid: #14867E;
+      --teal-soft: #EAF5F4;
+      --teal-border: #C5E2DF;
+      --dot-cyan: #73C8D5;
+      --dot-gold: #E3CD66;
+      --dot-coral: #EA7D8C;
+      --science-bg: #F2F6FA;
+      --science-border: #D4E1EE;
+      --science-ink: #24476B;
+      --bg: #F5F7FA;
+      --surface: #FFFFFF;
+      --text: #1E293B;
+      --text-muted: #526277;
+      --text-light: #718399;
+      --border: #DCE4EE;
+      --border-hover: #B8C8DA;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-sm: 0 2px 8px rgba(27, 42, 74, 0.04);
+      --shadow-md: 0 8px 28px rgba(27, 42, 74, 0.07);
+      --shadow-focus: 0 0 0 3px rgba(15, 118, 110, 0.16);
+      --transition: 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    #yena-survey-app *, #yena-survey-app *::before, #yena-survey-app *::after {
+      box-sizing: border-box;
+    }
+
+    #yena-survey-app {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    #yena-survey-app {
+      margin: 0;
+      font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 15px;
+      min-height: 100vh;
+      overflow-x: clip;
+    
+      position: relative;
+      isolation: isolate;}
+
+    /* Subtle ambient background accent */
+    #yena-survey-app::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 360px;
+      background: linear-gradient(180deg, #EBF4F5 0%, rgba(245, 247, 250, 0) 100%);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    /* Sticky Top Navigation Bar */
+    #yena-survey-app .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    #yena-survey-app .topbar-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    #yena-survey-app .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    #yena-survey-app .brand-logo {
+      height: 34px;
+      width: auto;
+      display: block;
+    }
+
+    #yena-survey-app .brand-divider {
+      width: 1px;
+      height: 22px;
+      background: var(--border);
+    }
+
+    #yena-survey-app .brand-tag {
+      font-size: 11.5px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      line-height: 1.25;
+    }
+
+    #yena-survey-app .stepper-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    #yena-survey-app .step-pill {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: all var(--transition);
+      white-space: nowrap;
+    }
+
+    #yena-survey-app .step-pill:hover {
+      border-color: var(--border-hover);
+      color: var(--navy);
+      background: #F8FAFC;
+    }
+
+    #yena-survey-app .step-pill.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #FFFFFF;
+      box-shadow: 0 3px 10px rgba(27, 42, 74, 0.16);
+    }
+
+    #yena-survey-app .step-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    #yena-survey-app .dot-1 { background: var(--dot-cyan); }
+    #yena-survey-app .dot-2 { background: var(--dot-gold); }
+    #yena-survey-app .dot-3 { background: var(--dot-coral); }
+
+    #yena-survey-app .topbar-status {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    #yena-survey-app .progress-chip {
+      background: var(--teal-soft);
+      color: var(--teal);
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--teal-border);
+      font-variant-numeric: tabular-nums;
+    }
+
+    #yena-survey-app .top-progress-track {
+      height: 3px;
+      background: #E6EDF4;
+      width: 100%;
+    }
+
+    #yena-survey-app .top-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--dot-cyan), var(--teal), var(--navy));
+      transition: width 0.35s ease;
+    }
+
+    /* Main Container */
+    #yena-survey-app .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    /* Hero Card */
+    #yena-survey-app .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 34px 36px 30px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 22px;
+    }
+
+    #yena-survey-app .hero-accent-bar {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, var(--navy) 0%, var(--teal) 55%, var(--dot-cyan) 76%, var(--dot-gold) 88%, var(--dot-coral) 100%);
+    }
+
+    #yena-survey-app .hero-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    #yena-survey-app .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--teal);
+    }
+
+    #yena-survey-app .hero-dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    #yena-survey-app .hero-dots span {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    #yena-survey-app .hero-time-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--teal);
+      background: var(--teal-soft);
+      border: 1px solid var(--teal-border);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    #yena-survey-app .hero-title {
+      margin: 0 0 12px;
+      font-size: clamp(25px, 4vw, 34px);
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+    }
+
+    #yena-survey-app .hero-lead {
+      margin: 0 0 20px;
+      color: var(--text);
+      font-size: 15.5px;
+      line-height: 1.7;
+    }
+
+    /* Privacy Box matching PDF */
+    #yena-survey-app .privacy-box {
+      background: var(--teal-soft);
+      border: 1px solid var(--teal-border);
+      border-left: 4px solid var(--teal);
+      border-radius: var(--radius-md);
+      padding: 15px 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 13px;
+      margin-bottom: 22px;
+    }
+
+    #yena-survey-app .privacy-icon {
+      flex-shrink: 0;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: #FFFFFF;
+      color: var(--teal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--teal-border);
+      margin-top: 1px;
+    }
+
+    #yena-survey-app .privacy-text {
+      font-size: 14px;
+      color: #16403D;
+      line-height: 1.62;
+    }
+
+    #yena-survey-app .privacy-text strong {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    /* Scientific Overview Strip inside Hero */
+    #yena-survey-app .science-overview {
+      background: var(--science-bg);
+      border: 1px solid var(--science-border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+    }
+
+    #yena-survey-app .science-overview-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    #yena-survey-app .science-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--science-ink);
+    }
+
+    #yena-survey-app .science-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin: 0 0 14px;
+      line-height: 1.58;
+    }
+
+    #yena-survey-app .pillar-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    #yena-survey-app .pillar-chip {
+      background: #FFFFFF;
+      border: 1px solid var(--science-border);
+      border-radius: 10px;
+      padding: 10px 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
+      cursor: pointer;
+      text-align: left;
+      font-family: inherit;
+      min-width: 0;
+    }
+
+    #yena-survey-app .pillar-chip:hover {
+      transform: translateY(-1px);
+      border-color: var(--teal-mid);
+      box-shadow: 0 4px 12px rgba(20, 134, 126, 0.08);
+    }
+
+    #yena-survey-app .pillar-code {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+      white-space: nowrap;
+    }
+
+    #yena-survey-app .pillar-qref {
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--teal);
+      background: var(--teal-soft);
+      padding: 1.5px 6px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    #yena-survey-app .pillar-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+
+    /* Draft Banner & View Toggle */
+    #yena-survey-app .utility-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    #yena-survey-app .draft-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    #yena-survey-app .draft-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #10B981;
+    }
+
+    #yena-survey-app .utility-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    #yena-survey-app .btn-ghost-sm {
+      appearance: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    #yena-survey-app .btn-ghost-sm:hover {
+      color: var(--navy);
+      border-color: var(--border-hover);
+      background: #F8FAFC;
+    }
+
+    #yena-survey-app .btn-ghost-sm.active {
+      background: var(--teal-soft);
+      color: var(--teal);
+      border-color: var(--teal-border);
+    }
+
+    /* Section Containers */
+    #yena-survey-app .survey-section {
+      display: none;
+      animation: fadeSlide 0.28s ease;
+    }
+
+    #yena-survey-app .survey-section.active, #yena-survey-app.show-all-sections .survey-section {
+      display: block;
+    }
+
+    #yena-survey-app.show-all-sections .section-nav-buttons, #yena-survey-app.show-all-sections .section-nav-back-3 {
+      display: none;
+    }
+
+    #yena-survey-app.show-all-sections .survey-section + .survey-section {
+      margin-top: 28px;
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    #yena-survey-app .section-header-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px 28px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    #yena-survey-app .section-kicker {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--teal);
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    #yena-survey-app .section-title {
+      margin: 0;
+      font-size: clamp(20px, 3vw, 25px);
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+
+    #yena-survey-app .section-note {
+      margin: 8px 0 0;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--teal);
+    }
+
+    #yena-survey-app .section-page-indicator {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding-top: 6px;
+      flex-shrink: 0;
+    }
+
+    #yena-survey-app .page-dash {
+      width: 18px;
+      height: 5px;
+      border-radius: 999px;
+      background: #D7E2EC;
+    }
+
+    #yena-survey-app .page-dash.active {
+      background: var(--teal);
+      width: 24px;
+    }
+
+    /* Question Cards */
+    #yena-survey-app .q-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px 28px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color var(--transition);
+    }
+
+    #yena-survey-app .q-card:focus-within {
+      border-color: #9CC8C4;
+    }
+
+    #yena-survey-app .q-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 13px;
+      margin-bottom: 14px;
+    }
+
+    #yena-survey-app .q-num {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--teal);
+      background: var(--teal-soft);
+      border: 1px solid var(--teal-border);
+      min-width: 34px;
+      height: 30px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+      margin-top: 1px;
+    }
+
+    #yena-survey-app .q-title-wrap {
+      flex: 1;
+      min-width: 0;
+    }
+
+    #yena-survey-app .q-label {
+      display: block;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.45;
+      margin: 0;
+    }
+
+    #yena-survey-app .q-sub {
+      margin: 5px 0 0;
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    #yena-survey-app .q-meta-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+      flex-wrap: wrap;
+    }
+
+    #yena-survey-app .limit-badge {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--teal);
+      background: var(--teal-soft);
+      border: 1px solid var(--teal-border);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    #yena-survey-app .limit-badge.full {
+      background: #FEF3C7;
+      border-color: #FDE68A;
+      color: #92400E;
+    }
+
+    #yena-survey-app .clear-btn {
+      appearance: none;
+      background: none;
+      border: none;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-light);
+      cursor: pointer;
+      padding: 2px 6px;
+      border-radius: 6px;
+      display: none;
+    }
+
+    #yena-survey-app .clear-btn.visible {
+      display: inline-flex;
+    }
+
+    #yena-survey-app .clear-btn:hover {
+      color: var(--navy);
+      background: #F1F5F9;
+    }
+
+    /* Inline Scientific Basis Callout Cards (Distributed) */
+    #yena-survey-app .science-callout {
+      background: linear-gradient(135deg, #F3F8FC 0%, #EFF7F6 100%);
+      border: 1px solid var(--science-border);
+      border-left: 3.5px solid var(--science-ink);
+      border-radius: var(--radius-md);
+      padding: 15px 18px;
+      margin-bottom: 16px;
+    }
+
+    #yena-survey-app .science-callout.inside-card {
+      margin-top: 12px;
+      margin-bottom: 18px;
+    }
+
+    #yena-survey-app .science-callout-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 7px;
+    }
+
+    #yena-survey-app .science-badge-group {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    #yena-survey-app .science-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--science-ink);
+      background: #FFFFFF;
+      border: 1px solid #C8D9EA;
+      padding: 3px 9px;
+      border-radius: 999px;
+      letter-spacing: 0.01em;
+    }
+
+    #yena-survey-app .science-tag.teal {
+      color: var(--teal);
+      border-color: var(--teal-border);
+    }
+
+    #yena-survey-app .science-callout p {
+      margin: 0;
+      font-size: 13.5px;
+      color: #2B4159;
+      line-height: 1.6;
+    }
+
+    /* Mini Framework Breakdown Pills (SBI & SMART) */
+    #yena-survey-app .framework-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 11px;
+    }
+
+    #yena-survey-app .fw-pill {
+      background: #FFFFFF;
+      border: 1px solid #D5E3EE;
+      border-radius: 9px;
+      padding: 6px 11px;
+      font-size: 12.5px;
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      line-height: 1.35;
+    }
+
+    #yena-survey-app .fw-letter {
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 11.5px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    #yena-survey-app .fw-letter.teal {
+      background: var(--teal);
+    }
+
+    /* Radio & Checkbox Choice Grids */
+    #yena-survey-app .choice-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    #yena-survey-app .choice-item {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding: 12px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      background: #FFFFFF;
+      cursor: pointer;
+      transition: all var(--transition);
+      user-select: none;
+    }
+
+    #yena-survey-app .choice-item:hover {
+      border-color: #96BFC0;
+      background: #FAFCFC;
+    }
+
+    #yena-survey-app .choice-item.selected {
+      border-color: var(--teal);
+      background: var(--teal-soft);
+      box-shadow: 0 2px 8px rgba(15, 118, 110, 0.08);
+    }
+
+    #yena-survey-app .choice-item.dimmed {
+      opacity: 0.52;
+    }
+
+    #yena-survey-app .choice-item input {
+      position: absolute;
+      opacity: 0;
+      width: 1px;
+      height: 1px;
+      pointer-events: none;
+    }
+
+    #yena-survey-app .choice-control {
+      width: 20px;
+      height: 20px;
+      border: 2px solid #9FB0C4;
+      background: #FFFFFF;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all var(--transition);
+    }
+
+    #yena-survey-app .choice-item[data-type="radio"] .choice-control {
+      border-radius: 50%;
+    }
+
+    #yena-survey-app .choice-item[data-type="checkbox"] .choice-control {
+      border-radius: 6px;
+    }
+
+    #yena-survey-app .choice-item.selected .choice-control {
+      border-color: var(--teal);
+      background: var(--teal);
+    }
+
+    #yena-survey-app .choice-item[data-type="radio"].selected .choice-control::after {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #FFFFFF;
+    }
+
+    #yena-survey-app .choice-item[data-type="checkbox"].selected .choice-control::after {
+      content: "";
+      width: 10px;
+      height: 6px;
+      border-left: 2.2px solid #FFFFFF;
+      border-bottom: 2.2px solid #FFFFFF;
+      transform: rotate(-45deg) translate(1px, -1px);
+    }
+
+    #yena-survey-app .choice-label {
+      font-size: 14.5px;
+      color: var(--text);
+      font-weight: 500;
+      line-height: 1.4;
+    }
+
+    #yena-survey-app .choice-item.selected .choice-label {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    /* Textareas */
+    #yena-survey-app .textarea-wrap {
+      position: relative;
+    }
+
+    #yena-survey-app .survey-textarea {
+      width: 100%;
+      min-height: 106px;
+      padding: 13px 15px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      font-family: inherit;
+      font-size: 14.5px;
+      line-height: 1.6;
+      color: var(--text);
+      background: #FCFDFE;
+      resize: vertical;
+      transition: all var(--transition);
+    }
+
+    #yena-survey-app .survey-textarea:hover {
+      border-color: var(--border-hover);
+    }
+
+    #yena-survey-app .survey-textarea:focus {
+      outline: none;
+      border-color: var(--teal);
+      background: #FFFFFF;
+      box-shadow: var(--shadow-focus);
+    }
+
+    #yena-survey-app .survey-textarea::placeholder {
+      color: #93A3B6;
+    }
+
+    /* Respondent Info Card & Inputs */
+    #yena-survey-app .respondent-card {
+      background: var(--surface);
+      border: 1.5px solid var(--teal-border);
+      border-radius: var(--radius-lg);
+      padding: 22px 28px 24px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+    }
+
+    #yena-survey-app .respondent-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    #yena-survey-app .respondent-title-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    #yena-survey-app .respondent-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--teal-soft);
+      border: 1px solid var(--teal-border);
+      color: var(--teal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    #yena-survey-app .respondent-title {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    #yena-survey-app .respondent-sub {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    #yena-survey-app .required-pill {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: #B45309;
+      background: #FFFBEB;
+      border: 1px solid #FDE68A;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    #yena-survey-app .respondent-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px 16px;
+    }
+
+    #yena-survey-app .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    #yena-survey-app .field-label {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--navy);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    #yena-survey-app .req-star {
+      color: #DC2626;
+      font-weight: 700;
+    }
+
+    #yena-survey-app .survey-input {
+      width: 100%;
+      height: 46px;
+      padding: 0 14px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      font-family: inherit;
+      font-size: 14.5px;
+      color: var(--text);
+      background: #FCFDFE;
+      transition: all var(--transition);
+    }
+
+    #yena-survey-app .survey-input:hover {
+      border-color: var(--border-hover);
+    }
+
+    #yena-survey-app .survey-input:focus {
+      outline: none;
+      border-color: var(--teal);
+      background: #FFFFFF;
+      box-shadow: var(--shadow-focus);
+    }
+
+    #yena-survey-app .survey-input::placeholder {
+      color: #93A3B6;
+    }
+
+    #yena-survey-app .survey-input.invalid {
+      border-color: #DC2626;
+      background: #FEF2F2;
+      box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
+    }
+
+    #yena-survey-app .field-error {
+      font-size: 12px;
+      color: #DC2626;
+      font-weight: 500;
+      min-height: 16px;
+      display: none;
+    }
+
+    #yena-survey-app .field-error.visible {
+      display: block;
+    }
+
+    #yena-survey-app .example-hint {
+      margin: 9px 0 0;
+      font-size: 13px;
+      color: var(--text-muted);
+      background: #F8FAFC;
+      border: 1px dashed #CBD7E4;
+      border-radius: var(--radius-sm);
+      padding: 9px 12px;
+      line-height: 1.55;
+    }
+
+    /* Q6 Likert Scale Legend & Matrix */
+    #yena-survey-app .likert-legend {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px 14px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px 15px;
+      margin-bottom: 16px;
+    }
+
+    #yena-survey-app .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--text);
+    }
+
+    #yena-survey-app .legend-key {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      background: var(--teal-soft);
+      color: var(--teal);
+      font-weight: 700;
+      font-size: 12.5px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border: 1px solid var(--teal-border);
+    }
+
+    #yena-survey-app .likert-table-wrap {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    #yena-survey-app .likert-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+    }
+
+    #yena-survey-app .likert-table thead th {
+      background: var(--navy-header);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 12px 6px;
+      text-align: center;
+    }
+
+    #yena-survey-app .likert-table thead th:first-child {
+      text-align: left;
+      padding-left: 16px;
+      width: 55%;
+    }
+
+    #yena-survey-app .likert-table tbody tr {
+      background: #FFFFFF;
+      border-top: 1px solid #EAEFF5;
+      transition: background var(--transition);
+    }
+
+    #yena-survey-app .likert-table tbody tr:nth-child(even) {
+      background: #F8FAFC;
+    }
+
+    #yena-survey-app .likert-table tbody tr:hover {
+      background: #F0F7F7;
+    }
+
+    #yena-survey-app .likert-table tbody tr.summary-row {
+      background: var(--teal-soft);
+      border-top: 2px solid var(--teal-border);
+    }
+
+    #yena-survey-app .likert-table tbody tr.summary-row td:first-child {
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    #yena-survey-app .likert-table td {
+      padding: 11px 6px;
+      vertical-align: middle;
+    }
+
+    #yena-survey-app .likert-table td:first-child {
+      padding: 12px 12px 12px 16px;
+      font-size: 14px;
+      color: var(--text);
+      line-height: 1.48;
+    }
+
+    #yena-survey-app .likert-cell {
+      text-align: center;
+    }
+
+    #yena-survey-app .likert-btn {
+      appearance: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1.5px solid #B7C5D5;
+      background: #FFFFFF;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all var(--transition);
+      position: relative;
+    }
+
+    #yena-survey-app .likert-btn:hover {
+      border-color: var(--teal);
+      color: var(--teal);
+      transform: scale(1.06);
+    }
+
+    #yena-survey-app .likert-btn.selected {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #FFFFFF;
+      box-shadow: 0 3px 10px rgba(15, 118, 110, 0.25);
+      transform: scale(1.04);
+    }
+
+    #yena-survey-app .likert-btn[data-val="K"].selected {
+      background: #526277;
+      border-color: #526277;
+      box-shadow: 0 3px 10px rgba(82, 98, 119, 0.22);
+    }
+
+    /* Mobile Likert Cards (hidden on desktop) */
+    #yena-survey-app .likert-mobile-list {
+      display: none;
+    }
+
+    #yena-survey-app .likert-m-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      background: #FFFFFF;
+      margin-bottom: 10px;
+    }
+
+    #yena-survey-app .likert-m-card.summary-row {
+      background: var(--teal-soft);
+      border-color: var(--teal-border);
+    }
+
+    #yena-survey-app .likert-m-statement {
+      font-size: 14.5px;
+      color: var(--text);
+      margin: 0 0 11px;
+      line-height: 1.5;
+    }
+
+    #yena-survey-app .likert-m-card.summary-row .likert-m-statement {
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    #yena-survey-app .likert-m-options {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 6px;
+    }
+
+    #yena-survey-app .likert-m-btn {
+      appearance: none;
+      height: 40px;
+      border-radius: 9px;
+      border: 1.5px solid #C6D2E0;
+      background: #FFFFFF;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    #yena-survey-app .likert-m-btn.selected {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #FFFFFF;
+      box-shadow: 0 3px 8px rgba(15, 118, 110, 0.2);
+    }
+
+    #yena-survey-app .likert-m-btn[data-val="K"].selected {
+      background: #526277;
+      border-color: #526277;
+    }
+
+    #yena-survey-app .likert-m-chosen {
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--teal);
+      font-weight: 600;
+      min-height: 18px;
+    }
+
+    /* Navigation & Submit Buttons */
+    #yena-survey-app .section-nav-buttons {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 22px;
+      margin-bottom: 8px;
+    }
+
+    #yena-survey-app .btn-primary, #yena-survey-app .btn-secondary, #yena-survey-app .btn-submit {
+      appearance: none;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 600;
+      padding: 13px 24px;
+      border-radius: 12px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all var(--transition);
+      border: 1.5px solid transparent;
+    }
+
+    #yena-survey-app .btn-primary {
+      background: var(--navy);
+      color: #FFFFFF;
+      box-shadow: 0 4px 14px rgba(27, 42, 74, 0.16);
+    }
+
+    #yena-survey-app .btn-primary:hover {
+      background: var(--navy-deep);
+      transform: translateY(-1px);
+    }
+
+    #yena-survey-app .btn-secondary {
+      background: #FFFFFF;
+      color: var(--navy);
+      border-color: var(--border);
+    }
+
+    #yena-survey-app .btn-secondary:hover {
+      border-color: var(--navy);
+      background: #F8FAFC;
+    }
+
+    #yena-survey-app .btn-submit {
+      background: linear-gradient(135deg, var(--teal) 0%, #0D645D 100%);
+      color: #FFFFFF;
+      padding: 15px 32px;
+      font-size: 15.5px;
+      box-shadow: 0 6px 18px rgba(15, 118, 110, 0.24);
+      min-width: 240px;
+    }
+
+    #yena-survey-app .btn-submit:hover:not(:disabled) {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 22px rgba(15, 118, 110, 0.3);
+    }
+
+    #yena-survey-app .btn-submit:disabled {
+      opacity: 0.68;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    /* Closing & Submit Panel */
+    #yena-survey-app .submit-panel {
+      background: var(--surface);
+      border: 1px solid var(--teal-border);
+      border-radius: var(--radius-lg);
+      padding: 26px 28px;
+      margin-top: 18px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    #yena-survey-app .closing-thanks {
+      margin: 0 0 6px;
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--teal);
+    }
+
+    #yena-survey-app .closing-note {
+      margin: 0 0 20px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    #yena-survey-app .submit-actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Scientific Footer / Methodology Summary Card */
+    #yena-survey-app .methodology-footer-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 24px 28px;
+      margin-top: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    #yena-survey-app .method-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    #yena-survey-app .method-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--science-bg);
+      border: 1px solid var(--science-border);
+      color: var(--science-ink);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    #yena-survey-app .method-head h3 {
+      margin: 0;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    #yena-survey-app .method-body {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.65;
+      margin: 0 0 14px;
+    }
+
+    #yena-survey-app .method-disclaimer {
+      background: #FFFBF0;
+      border: 1px solid #F3E2B3;
+      border-left: 3.5px solid #D9A726;
+      border-radius: var(--radius-sm);
+      padding: 11px 14px;
+      font-size: 13px;
+      color: #5C4610;
+      margin-bottom: 16px;
+      line-height: 1.55;
+    }
+
+    #yena-survey-app .method-refs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    #yena-survey-app .ref-pill {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--science-ink);
+      background: var(--science-bg);
+      border: 1px solid var(--science-border);
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+
+    /* Footer */
+    #yena-survey-app .page-footer {
+      margin-top: 26px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--text-light);
+    }
+
+    #yena-survey-app .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    #yena-survey-app .footer-logo {
+      height: 22px;
+      width: auto;
+      opacity: 0.9;
+    }
+
+    /* Success Screen */
+    #yena-survey-app .success-screen {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--teal-border);
+      border-radius: var(--radius-lg);
+      padding: 46px 32px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+      animation: fadeSlide 0.35s ease;
+    }
+
+    #yena-survey-app .success-screen.visible {
+      display: block;
+    }
+
+    #yena-survey-app .success-icon {
+      width: 66px;
+      height: 66px;
+      border-radius: 50%;
+      background: var(--teal-soft);
+      border: 2px solid var(--teal-border);
+      color: var(--teal);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    #yena-survey-app .success-title {
+      margin: 0 0 10px;
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    #yena-survey-app .success-desc {
+      max-width: 520px;
+      margin: 0 auto 22px;
+      color: var(--text-muted);
+      font-size: 15px;
+      line-height: 1.68;
+    }
+
+    #yena-survey-app .success-code {
+      display: inline-block;
+      background: #F4F7FA;
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    #yena-survey-app .demo-alert {
+      max-width: 560px;
+      margin: 0 auto 20px;
+      background: #FFFBEB;
+      border: 1px solid #FDE68A;
+      border-radius: 10px;
+      padding: 12px 16px;
+      font-size: 13px;
+      color: #78350F;
+      text-align: left;
+      display: none;
+    }
+
+    #yena-survey-app .demo-alert.visible {
+      display: block;
+    }
+
+    /* Toast Notification */
+    #yena-survey-app .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(90px);
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-size: 13.5px;
+      font-weight: 500;
+      box-shadow: 0 10px 30px rgba(20, 35, 60, 0.25);
+      z-index: 999;
+      opacity: 0;
+      transition: all 0.28s ease;
+      max-width: min(92vw, 480px);
+      text-align: center;
+    }
+
+    #yena-survey-app .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Spinner */
+    #yena-survey-app .spinner {
+      width: 17px;
+      height: 17px;
+      border: 2.2px solid rgba(255, 255, 255, 0.35);
+      border-top-color: #FFFFFF;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      display: none;
+    }
+
+    #yena-survey-app .btn-submit.loading .spinner {
+      display: inline-block;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* Modal for blank-submit confirmation */
+    #yena-survey-app .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 35, 60, 0.45);
+      backdrop-filter: blur(3px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 500;
+      padding: 20px;
+    }
+
+    #yena-survey-app .modal-backdrop.open {
+      display: flex;
+    }
+
+    #yena-survey-app .modal-box {
+      background: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      max-width: 420px;
+      width: 100%;
+      box-shadow: 0 18px 48px rgba(20, 35, 60, 0.22);
+    }
+
+    #yena-survey-app .modal-box h4 {
+      margin: 0 0 8px;
+      color: var(--navy);
+      font-size: 17px;
+    }
+
+    #yena-survey-app .modal-box p {
+      margin: 0 0 20px;
+      color: var(--text-muted);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    #yena-survey-app .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 780px) {
+
+      #yena-survey-app .brand-divider, #yena-survey-app .brand-tag {
+        display: none;
+      }
+
+      #yena-survey-app .pillar-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      #yena-survey-app .likert-legend {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    
+}
+
+    @media (max-width: 680px) {
+
+      #yena-survey-app .topbar-inner {
+        padding: 9px 14px;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      #yena-survey-app .brand-logo {
+        height: 28px;
+      }
+
+      #yena-survey-app .stepper-nav {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+        gap: 5px;
+      }
+
+      #yena-survey-app .step-pill {
+        flex: 1;
+        min-width: 0;
+        justify-content: center;
+        padding: 6px 6px;
+        font-size: 11px;
+        gap: 5px;
+      }
+
+      #yena-survey-app .hide-xs {
+        display: none;
+      }
+
+      #yena-survey-app .container {
+        padding: 18px 14px 48px;
+      }
+
+      #yena-survey-app .hero-card {
+        padding: 24px 18px 22px;
+      }
+
+      #yena-survey-app .section-header-card, #yena-survey-app .respondent-card, #yena-survey-app .q-card, #yena-survey-app .methodology-footer-card, #yena-survey-app .submit-panel {
+        padding: 18px 16px;
+      }
+
+      #yena-survey-app .respondent-grid {
+        grid-template-columns: 1fr;
+      }
+
+      #yena-survey-app .choice-grid {
+        grid-template-columns: 1fr;
+      }
+
+      /* Switch Likert Matrix to Mobile Cards */
+      #yena-survey-app .likert-table-wrap {
+        display: none;
+      }
+
+      #yena-survey-app .likert-mobile-list {
+        display: block;
+      }
+
+      #yena-survey-app .likert-legend {
+        grid-template-columns: 1fr 1fr;
+        gap: 7px 10px;
+        padding: 10px 12px;
+      }
+
+      #yena-survey-app .legend-item {
+        font-size: 12px;
+      }
+
+      #yena-survey-app .section-nav-buttons {
+        flex-direction: column-reverse;
+      }
+
+      #yena-survey-app .section-nav-buttons button {
+        width: 100%;
+      }
+
+      #yena-survey-app .btn-submit {
+        width: 100%;
+      }
+    
+}
+
+    @media (max-width: 420px) {
+
+      #yena-survey-app .pillar-grid {
+        grid-template-columns: 1fr;
+      }
+    
+}
+#yena-survey-app, #yena-survey-app * { box-sizing: border-box; }
+#yena-survey-app .topbar, #yena-survey-app .container { position: relative; z-index: 1; }
+#yena-survey-app .topbar { position: sticky; z-index: 100; }
